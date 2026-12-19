@@ -67,7 +67,7 @@
 // The result is written to a NEW image, so your original is never touched.
 // ============================================================================
 
-#feature-id    Utilities > StellarRadiance
+#feature-id    WannaBeHubble > StellarRadiance
 #feature-info  Adds a realistic glow to stars, or a soft bloom to nebulae and galaxies, using iterative Gaussian blur passes.
 
 #include <pjsr/Sizer.jsh>
