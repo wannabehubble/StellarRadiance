@@ -42,7 +42,7 @@ StellarRadiance imitates light scattering from optics and/or atmosphere by blurr
 1. Download `StellarRadiance.js` and save it somewhere permanent, for example `Documents/PixInsight/scripts/`.
 2. In PixInsight, open **Script > Feature Scripts...**
 3. Click **Add**, choose the folder that contains `StellarRadiance.js`, then click **Done**.
-4. The script now appears under **Script > Utilities > StellarRadiance**.
+4. The script now appears under **Script > WannaBeHubble > StellarRadiance**.
 
 To try it without installing, open the file in **Script > Script Editor** and press **F9** to run it.
 
